@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HR Attendance - Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body style="display:flex;align-items:center;justify-content:center;min-height:100vh;background:linear-gradient(135deg,#0f172a,#1e293b);">
+
+  <div class="card" style="width:100%;max-width:420px;padding:2.5rem 2rem;text-align:center;animation:fadeIn 0.8s ease;">
+    <h1 style="font-size:2rem;margin-bottom:0.5rem;">HR Attendance System</h1>
+    <p class="text-muted" style="margin-bottom:2rem;">Sign in to manage attendance</p>
+
+    <form>
+      <div style="margin-bottom:1.5rem;text-align:left;">
+        <label style="display:block;margin-bottom:0.5rem;font-weight:500;">Employee ID / Email</label>
+        <input type="text" required placeholder="e.g. 2023001 or juan@company.ph"
+               style="width:100%;padding:0.9rem 1rem;border:1px solid #334155;border-radius:0.5rem;background:#1e293b;color:#e2e8f0;">
+      </div>
+
+      <div style="margin-bottom:2rem;text-align:left;">
+        <label style="display:block;margin-bottom:0.5rem;font-weight:500;">Password</label>
+        <input type="password" required placeholder="••••••••"
+               style="width:100%;padding:0.9rem 1rem;border:1px solid #334155;border-radius:0.5rem;background:#1e293b;color:#e2e8f0;">
+      </div>
+
+      <button type="submit" class="btn" style="width:100%;padding:1rem;font-size:1.05rem;">Sign In</button>
+    </form>
+
+    <div style="margin-top:1.5rem;">
+      <a href="#" class="text-primary" style="text-decoration:none;font-size:0.95rem;">Forgot password?</a>
+    </div>
+
+    <p class="text-muted" style="margin-top:3rem;font-size:0.875rem;">© 2026 Company HR Dept. All rights reserved.</p>
+  </div>
+
+  <style>
+    @keyframes fadeIn { from {opacity:0;transform:translateY(20px);} to {opacity:1;transform:translateY(0);} }
+  </style>
+</body>
+</html>
